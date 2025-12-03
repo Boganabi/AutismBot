@@ -1,1 +1,1 @@
-# AutismBot
+# DiscordInterestBot
